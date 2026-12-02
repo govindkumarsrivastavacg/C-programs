@@ -1,21 +1,33 @@
 /*Function to calculate the value of a raised to b*/
 #include<stdio.h>
-float power(float,float);
+double power(double,int);
 int main()
 {
-    float a,b,c;
+    double a,c;
+    int b;
     printf("Enter a and b:");
-    scanf("%f%f",&a,&b);
+    scanf("%lf%d",&a,&b);
     c=power(a,b);
-    printf("\n %f to the power %f is %f ",a,b,c);
+    printf("\n %lf to the power %d is %lf ",a,b,c);
     return 0;
 }
-float power(float x,float y)
+double power(double x,int n)
 {
-    float d=1.0;
-    for(int i=1; i<=y;i++)
+    double d=1.0;
+    if(x>-100.0 && x<100.0)
     {
-        d=d*x;
+        if(n>0){
+            for(int i=1; i<=n;i++)
+            {
+                d=d*x;
+            }
+        }
+        else{
+            for(int i=1;i<=(-1*(n));i++)
+            {
+                d=d*(1/x);
+            }
+        }
     }
     return(d);
 }

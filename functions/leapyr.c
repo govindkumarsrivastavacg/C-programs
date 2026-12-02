@@ -14,7 +14,7 @@ int main()
 }
 int year(int yr)
 {
-    if((yr%400==0)&&(yr%100==0))
+    if((yr%400==0))
         printf("\nThe year %d is a leap year",yr);
     else if((yr%100!=0)&&(yr%4==0))
          printf("\nThe year %d is a leap year",yr);
