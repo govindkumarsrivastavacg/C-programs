@@ -1,10 +1,11 @@
 #include <iostream>
 
+template <class T>
 class calculator{
     private:
-        double a,b;
+        T a,b;
     public:
-        calculator(double x,double y)
+        calculator(T x,T y)
         {
             a=x;
             b=y;
@@ -33,7 +34,7 @@ int main(){
     int choice=1;
     std::cout<<"\nEnter the first and second number: ";
     std::cin>>x>>y;
-    calculator C(x,y);
+    calculator<double> C(x,y);
     while(choice!=0){
         std::cout<<"\n\nEnter the operation you want to perform: \nAddition: 1\nSubtraction: 2\nMultiplication: 3\nDivision: 4\nStop Operation: 0\n";
         std::cin>>choice;
